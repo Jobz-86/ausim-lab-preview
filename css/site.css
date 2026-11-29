@@ -381,20 +381,9 @@ body.home {
 }
 .wall-track.go-left { animation: home-left 78s linear infinite; }
 .wall-track.go-right { animation: home-right 78s linear infinite; }
-.wall-track.go-up { animation: wall-up 78s linear infinite; }
-.wall-track.go-down { animation: wall-down 78s linear infinite; }
 .wall-sheet {
-  display: grid;
-  grid-template-columns: 1182px 1182px;
-  grid-template-rows: 268px 268px;
-}
-@keyframes wall-up {
-  from { transform: translateY(0); }
-  to { transform: translateY(-50%); }
-}
-@keyframes wall-down {
-  from { transform: translateY(-50%); }
-  to { transform: translateY(0); }
+  display: flex;
+  width: max-content;
 }
 .wall { position: relative; flex: none; }
 .tile {
@@ -473,9 +462,7 @@ body.home .card {
   .vtrack, .ltrack,
   .wall-track,
   .wall-track.go-left,
-  .wall-track.go-right,
-  .wall-track.go-up,
-  .wall-track.go-down { animation: none; }
+  .wall-track.go-right { animation: none; }
 }
 @media (max-width: 860px) {
   .home-head { grid-template-columns: 1fr; }
