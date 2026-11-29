@@ -99,6 +99,26 @@ body {
   font-weight: 700;
 }
 .kicker { color: var(--muted); margin: 0 0 8px; }
+.card .motto {
+  margin: 2px 0 1.15rem;
+  padding: 0;
+  border: 0;
+}
+.card .motto p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+.card .motto footer {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+.card .motto footer::before {
+  content: "\2014\00a0";
+}
 .card p { margin: 0 0 0.85rem; }
 .card figure { margin: 16px 0; }
 .card figure img, .shot img { width: 100%; height: auto; display: block; border-radius: 8px; }
