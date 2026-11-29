@@ -280,8 +280,8 @@ body.home {
 .home-nav .langlink { margin-left: auto; color: var(--accent); font-weight: 650; }
 .stage {
   display: grid;
-  grid-template-columns: minmax(228px, 252px) minmax(280px, 1fr) minmax(210px, 280px);
-  gap: 22px;
+  grid-template-columns: 148px minmax(280px, 1fr) minmax(210px, 280px);
+  gap: 18px;
   height: 520px;
   margin: 8px 0 6px;
 }
@@ -314,6 +314,10 @@ body.home {
   gap: 12px;
   padding-bottom: 12px;
 }
+.platforms .vset {
+  gap: 8px;
+  padding-bottom: 8px;
+}
 .vcol.up .vtrack { animation: home-rise 42s linear infinite; }
 .vcol.down .vtrack { animation: home-fall 48s linear infinite; }
 @keyframes home-rise {
@@ -327,21 +331,21 @@ body.home {
 .platforms .pcard {
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 8px 22px rgba(16, 42, 82, 0.06);
 }
 .platforms .pcard img {
   width: 100%;
-  height: 112px;
+  aspect-ratio: 1;
+  height: auto;
   object-fit: contain;
   display: block;
   background: #f4f7fb;
 }
-.platforms .pcard .body { padding: 8px 10px 10px; }
-.platforms .pcard h3 { margin: 0 0 2px; font-size: 0.92rem; line-height: 1.35; }
-.platforms .pcard .cap { margin: 0; color: var(--muted); font-size: 0.76rem; text-align: left; }
-.platforms .pcard .detail { margin: 4px 0 0; font-size: 0.76rem; line-height: 1.4; color: #33414d; }
+.platforms .pcard .body { padding: 6px 7px 7px; }
+.platforms .pcard h3 { margin: 0; font-size: 0.78rem; line-height: 1.3; }
+.platforms .pcard .cap { margin: 2px 0 0; color: var(--muted); font-size: 0.68rem; line-height: 1.35; text-align: left; }
+.platforms .pcard .detail { margin: 3px 0 0; font-size: 0.68rem; line-height: 1.35; color: #33414d; }
 .wcard {
   display: block;
   color: var(--ink);
@@ -389,7 +393,7 @@ body.home {
 .tile {
   position: absolute;
   background: #dce5ef;
-  border-radius: 4px;
+  border-radius: 6px;
 }
 .wall-window:hover .wall-track,
 .wall-window:focus-within .wall-track { animation-play-state: paused; }
@@ -475,7 +479,7 @@ body.home .card {
       "left right";
     height: auto;
   }
-  .members { grid-area: members; min-height: 400px; }
+  .members { grid-area: members; min-height: 530px; }
   .stage-col.left { grid-area: left; height: 460px; }
   .stage-col.right { grid-area: right; height: 460px; }
   .lane { grid-template-columns: 6.4rem minmax(0, 1fr); }
