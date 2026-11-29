@@ -282,7 +282,7 @@ body.home {
   display: grid;
   grid-template-columns: 148px minmax(280px, 1fr) minmax(210px, 280px);
   gap: 18px;
-  height: 520px;
+  height: 348px;
   margin: 8px 0 6px;
 }
 .stage-col {
@@ -479,7 +479,7 @@ body.home .card {
       "left right";
     height: auto;
   }
-  .members { grid-area: members; min-height: 530px; }
+  .members { grid-area: members; min-height: 340px; }
   .stage-col.left { grid-area: left; height: 460px; }
   .stage-col.right { grid-area: right; height: 460px; }
   .lane { grid-template-columns: 6.4rem minmax(0, 1fr); }
