@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Research</title>
+<link rel="stylesheet" href="../css/site.css">
+<link rel="icon" href="../images/lab/logo.png">
+
+</head>
+<body>
+<div class="draft" role="status">Unpublished draft. This site is not public.</div>
+<div class="backdrop"></div>
+<div class="shell">
+  <aside class="side">
+    <img class="mark" src="../images/lab/logo.png" alt="AUSIM Lab">
+    <div class="labname">AUSIM Lab<br>Shenzhen University</div>
+    <nav><a class="" href="index.html"><strong>Overview</strong><span>The laboratory</span></a><a class="active" href="research.html"><strong>Research</strong><span>Directions and platforms</span></a><a class="" href="team.html"><strong>Team</strong><span>Director and training</span></a><a class="" href="publications.html"><strong>Results</strong><span>Papers and contests</span></a><a class="" href="cooperation.html"><strong>Cooperation</strong><span>Partners</span></a><a class="" href="contact.html"><strong>Contact</strong><span>Email and pages</span></a><a class="" href="index.html#join"><strong>Join</strong><span>Recruitment</span></a></nav>
+    <p class="lang"><a href="../index.html">中文</a></p>
+  </aside>
+  <main class="card">
+
+
+<h1>Research</h1>
+<p>Autonomous navigation follows the chain “perception — traversability and risk modeling — planning — safe control,” in three research directions and six blocks.</p>
+<div class="filters"><button type="button" data-filter="all" class="on">All</button>
+<button type="button" data-filter="offroad" class="">Off-road</button>
+<button type="button" data-filter="dynamic" class="">Dynamic</button>
+<button type="button" data-filter="multi" class="">Multi-robot</button>
+<button type="button" data-filter="manipulation" class="">Manipulation</button>
+<button type="button" data-filter="platform" class="">Platforms</button></div>
+<div class="grid">
+<article class="item" data-group="offroad">
+<img src="../images/lab/nav-offroad.png" alt="Off-road navigation: human demonstration trajectories and a risk-cost map">
+<div class="body"><h3>Off-road navigation</h3><p class="cap">Human demonstration trajectories and a risk-cost map</p><p class="detail">Terrain understanding and traversability representation: multi-sensor fusion localization in off-road environments, and traversability mapping that fuses semantics and geometry. Risk decisions and embodied navigation: terrain-risk learning from human demonstration, and safe path planning.</p></div>
+</article><article class="item" data-group="dynamic">
+<img src="../images/lab/nav-dynamic.png" alt="Dynamic navigation: a safe obstacle-avoidance experiment among pedestrians">
+<div class="body"><h3>Dynamic navigation</h3><p class="cap">A safe obstacle-avoidance experiment among pedestrians</p><p class="detail">Dynamic perception and risk prediction (在研). Safe decisions and interactive navigation: safety-critical model predictive control based on extended Euclidean distance, risk-sampling optimization, and velocity-obstacle methods.</p></div>
+</article><article class="item" data-group="multi">
+<img src="../images/lab/nav-multi.png" alt="Multi-robot collaboration: a cooperative navigation experiment in a dynamic environment">
+<div class="body"><h3>Multi-robot collaboration</h3><p class="cap">A cooperative navigation experiment in a dynamic environment</p><p class="detail">Collaborative perception and localization: distributed multi-robot SLAM, and alternating leapfrog collaborative SLAM in degenerate tunnel environments. Collaborative planning and task division: distributed swarm navigation based on smoothed-particle hydrodynamics, and multi-vehicle cooperative task assignment.</p></div>
+</article><article class="item" data-group="manipulation">
+<img src="../images/lab/manipulation.png" alt="Assembly pre-adjustment: an arm pushes a T-shaped object to a target pose">
+<div class="body"><h3>Intelligent manipulation</h3><p class="cap">An arm pushes a T-shaped object to a target pose</p><p class="detail">Robot skill learning and augmentation for assembly tasks, and manipulation-skill learning with Sim2Real transfer in contact-rich scenes, combined with autonomous navigation to form a mobile-manipulation capability.</p></div>
+</article><article class="item" data-group="platform">
+<img src="../images/lab/platform-wheeled-1.png" alt="Wheeled mobile robot">
+<div class="body"><h3>Wheeled mobile robot</h3><p class="cap">Ground platform</p><p class="detail">The laboratory has wheeled mobile robots.</p></div>
+</article><article class="item" data-group="platform">
+<img src="../images/lab/platform-wheeled-2.png" alt="Wheeled mobile robot">
+<div class="body"><h3>Wheeled mobile robot</h3><p class="cap">Ground platform</p><p class="detail">The laboratory has wheeled mobile robots.</p></div>
+</article><article class="item" data-group="platform">
+<img src="../images/lab/platform-quadruped.png" alt="Quadruped robot">
+<div class="body"><h3>Quadruped robot</h3><p class="cap">Ground platform</p><p class="detail">The laboratory has quadruped robots.</p></div>
+</article><article class="item" data-group="platform">
+<img src="../images/lab/platform-humanoid.png" alt="Humanoid robot">
+<div class="body"><h3>Humanoid robot</h3><p class="cap">Ground platform</p><p class="detail">The laboratory has humanoid robots.</p></div>
+</article><article class="item" data-group="platform">
+<img src="../images/lab/platform-uav.png" alt="Micro-quadrotor swarm">
+<div class="body"><h3>Micro-quadrotor swarm</h3><p class="cap">Aerial platform</p><p class="detail">The laboratory has a micro-quadrotor verification swarm.</p></div>
+</article>
+</div>
+<p>The laboratory has wheeled mobile robots, quadruped robots, humanoid robots, and a micro-quadrotor verification swarm. These support physical experiments on ground, aerial, and multi-robot platforms.</p>
+<p>Embodied collaboration (具身协作) is not a current research direction. It is only a possible later extension.</p>
+
+<script>
+document.querySelectorAll(".filters button").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var key = btn.getAttribute("data-filter");
+    document.querySelectorAll(".filters button").forEach(function (b) { b.classList.toggle("on", b === btn); });
+    document.querySelectorAll(".item").forEach(function (card) {
+      card.hidden = key !== "all" && card.getAttribute("data-group") !== key;
+    });
+  });
+});
+</script>
+
+
+  </main>
+  <aside class="rail">
+    <p>Links</p>
+    <a href="publications.html">Results</a><a href="https://cmce.szu.edu.cn/info/1686/5237.htm">Faculty page</a><a href="mailto:zhangbo@szu.edu.cn">Email</a><a href="https://space.bilibili.com/509380729">Bilibili</a>
+  </aside>
+</div>
+<p class="foot">© 2026 AUSIM Lab · Shenzhen University. Unpublished draft. No public deployment.</p>
+</body>
+</html>
