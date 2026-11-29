@@ -475,7 +475,7 @@ body.home .card {
       "left right";
     height: auto;
   }
-  .members { grid-area: members; min-height: 360px; }
+  .members { grid-area: members; min-height: 400px; }
   .stage-col.left { grid-area: left; height: 460px; }
   .stage-col.right { grid-area: right; height: 460px; }
   .lane { grid-template-columns: 6.4rem minmax(0, 1fr); }
