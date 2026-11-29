@@ -213,22 +213,20 @@ body {
 
 /* Homepage stage: original layout, shared type and color with the rest of the site. */
 body.home {
-  background: #e7eef6;
+  background: #eef3f8;
 }
 .home-wrap {
-  max-width: 1240px;
+  max-width: 1180px;
   margin: 0 auto;
-  padding: 18px 18px 8px;
+  padding: 8px 22px 8px;
 }
 .home-head {
   display: grid;
   grid-template-columns: 168px minmax(0, 1fr);
-  gap: 8px 18px;
+  gap: 6px 18px;
   align-items: start;
-  background: #fff;
-  border-radius: 22px;
-  padding: 16px 20px 12px;
-  box-shadow: 0 16px 48px rgba(12, 36, 72, 0.12);
+  background: transparent;
+  padding: 14px 0 6px;
 }
 .home-head > * { min-width: 0; }
 .home-head .mark {
@@ -268,9 +266,8 @@ body.home {
   flex-wrap: wrap;
   gap: 6px 16px;
   align-items: baseline;
-  margin-top: 10px;
-  padding-top: 8px;
-  border-top: 1px solid var(--line);
+  margin-top: 8px;
+  padding-top: 0;
 }
 .home-nav a {
   color: var(--ink);
@@ -283,10 +280,10 @@ body.home {
 .home-nav .langlink { margin-left: auto; color: var(--accent); font-weight: 650; }
 .stage {
   display: grid;
-  grid-template-columns: minmax(210px, 248px) minmax(0, 1fr) minmax(210px, 248px);
-  gap: 14px;
-  height: 520px;
-  margin: 14px 0 16px;
+  grid-template-columns: minmax(200px, 230px) minmax(0, 1fr) minmax(200px, 230px);
+  gap: 28px;
+  height: 500px;
+  margin: 8px 0 6px;
 }
 .vcol {
   overflow: hidden;
@@ -313,20 +310,20 @@ body.home {
   to { transform: translateY(0); }
 }
 .pcard {
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  overflow: hidden;
-  box-shadow: 0 8px 22px rgba(16, 42, 82, 0.06);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
 }
 .pcard img {
   width: 100%;
-  height: 148px;
+  height: 132px;
   object-fit: contain;
   display: block;
-  background: #f4f7fb;
+  background: transparent;
 }
-.pcard .body { padding: 8px 10px 10px; }
+.pcard .body { padding: 6px 0 8px; }
 .pcard h3 { margin: 0 0 2px; font-size: 0.95rem; line-height: 1.35; }
 .pcard .cap { margin: 0; color: var(--muted); font-size: 0.78rem; text-align: left; }
 .pcard .detail { margin: 4px 0 0; font-size: 0.78rem; line-height: 1.45; color: #33414d; }
@@ -335,17 +332,15 @@ body.home {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 12px;
-  background: #fff;
-  border-radius: 22px;
-  box-shadow: 0 16px 48px rgba(12, 36, 72, 0.12);
+  gap: 22px;
+  background: transparent;
   overflow: hidden;
 }
 .soon {
   margin: 0;
-  padding: 14px 18px 0;
+  padding: 0 0 0 2px;
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   letter-spacing: 0.01em;
 }
 .lane {
@@ -356,9 +351,9 @@ body.home {
 }
 .lane-name {
   margin: 0;
-  padding-left: 16px;
-  color: var(--accent);
-  font-size: 0.82rem;
+  padding-left: 0;
+  color: var(--muted);
+  font-size: 0.8rem;
   font-weight: 650;
   line-height: 1.3;
 }
@@ -367,14 +362,15 @@ body.home {
   mask-image: linear-gradient(to right, transparent, #000 10px, #000 calc(100% - 14px), transparent);
 }
 .ltrack { display: flex; width: max-content; }
-.lset { display: flex; gap: 12px; padding-right: 12px; }
+.lset { display: flex; gap: 28px; padding-right: 28px; }
 .seat {
-  width: 118px;
-  height: 74px;
+  width: 44px;
+  height: 3px;
   flex: none;
-  border: 1px dashed #c5d3e4;
-  border-radius: 12px;
-  background: #f6f9fc;
+  align-self: center;
+  border: 0;
+  border-radius: 2px;
+  background: #d3dce6;
 }
 .lane-a { animation: home-left 38s linear infinite; }
 .lane-b { animation: home-right 46s linear infinite; }
@@ -390,14 +386,19 @@ body.home {
 .vcol:focus-within .vtrack,
 .lane:hover .ltrack,
 .lane:focus-within .ltrack { animation-play-state: paused; }
-body.home .card { min-height: 0; }
+body.home .card {
+  min-height: 0;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 18px 0 8px;
+}
 .home-links {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 18px;
-  margin: 0.4rem 0 0;
-  padding-top: 8px;
-  border-top: 1px solid var(--line);
+  margin: 0.6rem 0 0;
+  padding-top: 0;
 }
 .home-links a { color: var(--accent); text-decoration: none; font-size: 0.95rem; }
 @media (prefers-reduced-motion: reduce) {
