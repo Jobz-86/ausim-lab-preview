@@ -66,6 +66,21 @@ body {
   color: var(--accent);
   font-weight: 650;
 }
+.ename {
+  display: block;
+  margin: 0 0 4px;
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.4;
+  font-weight: 650;
+}
+.labname .ename {
+  margin: 6px 0 4px;
+  color: var(--ink);
+  font-size: 0.72rem;
+  line-height: 1.35;
+  font-weight: 600;
+}
 .side nav a, .rail a {
   display: block;
   text-decoration: none;
