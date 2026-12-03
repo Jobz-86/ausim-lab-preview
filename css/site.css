@@ -391,12 +391,7 @@ body.home {
   width: max-content;
   height: 100%;
 }
-.wall {
-  position: relative;
-  flex: none;
-  height: 280.8px;
-  width: 878.4px;
-}
+.wall { position: relative; flex: none; }
 .tile {
   position: absolute;
   background: #dce5ef;
@@ -493,7 +488,8 @@ body.home .card {
 }
 @media (min-width: 861px) {
   .stage {
-    grid-template-rows: auto minmax(0, 1fr);
+    height: auto;
+    grid-template-rows: auto 280.8px;
     gap: 6px 18px;
   }
   .stage-col,
@@ -501,14 +497,8 @@ body.home .card {
   .stage-col.left .col-label { grid-column: 1; grid-row: 1; align-self: end; }
   .stage-col.left .vcol { grid-column: 1; grid-row: 2; }
   .soon { grid-column: 2; grid-row: 1; align-self: end; }
-  .wall-window { grid-column: 2; grid-row: 2; height: 100%; }
+  .wall-window { grid-column: 2; grid-row: 2; }
   .stage-col.right .col-label { grid-column: 3; grid-row: 1; align-self: end; }
   .stage-col.right .vcol { grid-column: 3; grid-row: 2; }
-  .vcol,
-  .wall-window { min-height: 0; height: 100%; }
-  .wall {
-    height: 100%;
-    width: auto;
-    aspect-ratio: 878.4 / 280.8;
-  }
+  .vcol { min-height: 0; height: 100%; max-height: 280.8px; }
 }
