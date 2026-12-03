@@ -378,18 +378,25 @@ body.home {
   font-size: 0.78rem;
   letter-spacing: 0.01em;
 }
-.wall-window { overflow: hidden; min-width: 0; }
+.wall-window { overflow: hidden; min-width: 0; min-height: 0; }
 .wall-track {
   display: flex;
   width: max-content;
+  height: 100%;
 }
 .wall-track.go-left { animation: home-left 78s linear infinite; }
 .wall-track.go-right { animation: home-right 78s linear infinite; }
 .wall-sheet {
   display: flex;
   width: max-content;
+  height: 100%;
 }
-.wall { position: relative; flex: none; }
+.wall {
+  position: relative;
+  flex: none;
+  height: 280.8px;
+  width: 878.4px;
+}
 .tile {
   position: absolute;
   background: #dce5ef;
@@ -483,4 +490,25 @@ body.home .card {
   .stage-col.left { grid-area: left; height: 460px; }
   .stage-col.right { grid-area: right; height: 460px; }
   .lane { grid-template-columns: 6.4rem minmax(0, 1fr); }
+}
+@media (min-width: 861px) {
+  .stage {
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 6px 18px;
+  }
+  .stage-col,
+  .members { display: contents; }
+  .stage-col.left .col-label { grid-column: 1; grid-row: 1; align-self: end; }
+  .stage-col.left .vcol { grid-column: 1; grid-row: 2; }
+  .soon { grid-column: 2; grid-row: 1; align-self: end; }
+  .wall-window { grid-column: 2; grid-row: 2; height: 100%; }
+  .stage-col.right .col-label { grid-column: 3; grid-row: 1; align-self: end; }
+  .stage-col.right .vcol { grid-column: 3; grid-row: 2; }
+  .vcol,
+  .wall-window { min-height: 0; height: 100%; }
+  .wall {
+    height: 100%;
+    width: auto;
+    aspect-ratio: 878.4 / 280.8;
+  }
 }
