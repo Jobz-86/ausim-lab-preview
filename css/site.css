@@ -362,6 +362,29 @@ body.home {
 .wcard.w-sm h3 { font-size: 0.82rem; font-weight: 600; }
 .wcard p { margin: 0; color: var(--muted); font-size: 0.76rem; line-height: 1.4; }
 .wcard:hover h3 { color: var(--accent); }
+.ncard {
+  display: block;
+  color: var(--ink);
+  text-decoration: none;
+  margin: 0 0 2px;
+  padding: 8px 8px 11px;
+  border-left: 2px solid var(--accent);
+}
+.ncard .when {
+  margin: 0 0 3px;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+.ncard h3 {
+  margin: 0 0 4px;
+  font-size: 0.9rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+.ncard p { margin: 0; color: var(--muted); font-size: 0.74rem; line-height: 1.4; }
+.ncard:hover h3 { color: var(--accent); }
 .members {
   min-width: 0;
   display: flex;
