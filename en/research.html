@@ -4,67 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Research</title>
+<title>Research · AUSIM Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;600;700&family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/site.css">
 <link rel="icon" href="../images/lab/logo.png">
-
 </head>
 <body>
 <div class="draft" role="status">Unpublished draft. This site is not public.</div>
-<div class="backdrop"></div>
-<div class="shell">
-  <aside class="side">
-    <img class="mark" src="../images/lab/logo.png" alt="AUSIM Lab">
-    <nav><a class="" href="index.html"><strong>Overview</strong><span>The laboratory</span></a><a class="active" href="research.html"><strong>Research</strong><span>Directions and platforms</span></a><a class="" href="team.html"><strong>Team</strong><span>Director and training</span></a><a class="" href="publications.html"><strong>Results</strong><span>Papers and contests</span></a><a class="" href="cooperation.html"><strong>Cooperation</strong><span>Partners</span></a><a class="" href="contact.html"><strong>Contact</strong><span>Email and pages</span></a><a class="" href="index.html#join"><strong>Join</strong><span>Recruitment</span></a></nav>
-    <p class="lang"><a href="../index.html">中文</a></p>
-  </aside>
-  <main class="card">
-
-
-<h1>Research</h1>
-<p>Autonomous navigation follows the chain “perception — traversability and risk modeling — planning — safe control,” in three research directions and six blocks.</p>
-<div class="filters"><button type="button" data-filter="all" class="on">All</button>
-<button type="button" data-filter="offroad" class="">Off-road navigation</button>
-<button type="button" data-filter="dynamic" class="">Dynamic navigation</button>
-<button type="button" data-filter="multi" class="">Multi-robot collaborative navigation</button>
-<button type="button" data-filter="manipulation" class="">Embodied operations and applications</button>
-<button type="button" data-filter="platform" class="">Platforms</button></div>
-<div class="grid">
-<article class="item" data-group="offroad">
-<img src="../images/lab/nav-offroad.png" alt="Off-road navigation: human demonstration trajectories and a risk-cost map">
-<div class="body"><h3>Off-road navigation</h3><p class="cap">Human demonstration trajectories and a risk-cost map</p><p class="detail">Terrain understanding and traversability representation: multi-sensor fusion localization in off-road environments, and traversability mapping that fuses semantics and geometry. Risk decisions and embodied navigation: terrain-risk learning from human demonstration, and safe path planning.</p></div>
-</article><article class="item" data-group="dynamic">
-<img src="../images/lab/nav-dynamic.png" alt="Dynamic navigation: a safe obstacle-avoidance experiment among pedestrians">
-<div class="body"><h3>Dynamic navigation</h3><p class="cap">A safe obstacle-avoidance experiment among pedestrians</p><p class="detail">Dynamic perception and risk prediction (在研). Safe decisions and interactive navigation: safety-critical model predictive control based on extended Euclidean distance, risk-sampling optimization, and velocity-obstacle methods.</p></div>
-</article><article class="item" data-group="multi">
-<img src="../images/lab/nav-multi.png" alt="Multi-robot collaborative navigation: a cooperative navigation experiment in a dynamic environment">
-<div class="body"><h3>Multi-robot collaborative navigation</h3><p class="cap">A cooperative navigation experiment in a dynamic environment</p><p class="detail">Collaborative perception and localization: distributed multi-robot SLAM, and alternating leapfrog collaborative SLAM in degenerate tunnel environments. Collaborative planning and task division: distributed swarm navigation based on smoothed-particle hydrodynamics, and multi-vehicle cooperative task assignment.</p></div>
-</article><article class="item" data-group="manipulation">
-<img src="../images/lab/manipulation.png" alt="Assembly pre-adjustment: an arm pushes a T-shaped object to a target pose">
-<div class="body"><h3>Embodied operations and applications</h3><p class="cap">An arm pushes a T-shaped object to a target pose</p><p class="detail">Robot skill learning and augmentation for assembly tasks, and manipulation-skill learning with Sim2Real transfer in contact-rich scenes, combined with autonomous navigation to form a mobile-manipulation capability.</p></div>
-</article><article class="item" data-group="platform">
-<img src="../images/lab/platform-wheeled-1.png" alt="Wheeled mobile robot ×2, AgileX Scout 2.0">
-<div class="body"><h3>Wheeled mobile robot ×2</h3><p class="cap">Ground platform · AgileX Scout 2.0</p></div>
-</article><article class="item" data-group="platform">
-<img src="../images/lab/platform-wheeled-2.png" alt="Wheeled mobile robot ×2, AgileX Scout 2.0">
-<div class="body"><h3>Wheeled mobile robot ×2</h3><p class="cap">Ground platform · AgileX Scout 2.0</p></div>
-</article><article class="item" data-group="platform">
-<img src="../images/lab/platform-quadruped.png" alt="Quadruped robot ×3, Unitree B2">
-<div class="body"><h3>Quadruped robot ×3</h3><p class="cap">Ground platform · Unitree B2</p></div>
-</article><article class="item" data-group="platform">
-<img src="../images/lab/platform-humanoid.png" alt="Humanoid robot ×3, Unitree G2">
-<div class="body"><h3>Humanoid robot ×3</h3><p class="cap">Ground platform · Unitree G2</p></div>
-</article><article class="item" data-group="platform">
-<img src="../images/lab/platform-uav.png" alt="Micro-quadrotor swarm ×8">
-<div class="body"><h3>Micro-quadrotor swarm ×8</h3><p class="cap">Aerial platform</p></div>
-</article><article class="item" data-group="platform">
-<img src="../images/lab/platform-ur5e.png" alt="UR5e robot-arm assembly platform">
-<div class="body"><h3>UR5e robot-arm assembly platform</h3><p class="cap">Intelligent-manipulation platform</p><p class="detail">A robot-arm experimental platform for peg-in-hole assembly and related tasks, equipped with a UR5e arm and a RealSense D435 camera.</p></div>
-</article>
+<header class="top">
+  <div class="wrap top-bar">
+    <a class="brand" href="index.html"><img src="../images/lab/logo.png" alt="AUSIM Lab"></a>
+    <button class="nav-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Pages">
+      <a href="index.html">Home</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="team.html">People</a>
+      <a href="cooperation.html">Cooperation</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html#join">Join</a>
+      <a class="lang" href="../research.html">中文</a>
+    </nav>
+  </div>
+</header>
+<div class="motto">
+  <div class="wrap">
+    <blockquote cite="https://blog.coursera.org/history-began-when-humans-invented-gods-and-will/">
+      <p>History began when humans invented gods – and will end when humans become gods.</p>
+      <footer>Yuval Noah Harari</footer>
+    </blockquote>
+  </div>
 </div>
-<p>The laboratory has wheeled mobile robots, quadruped robots, humanoid robots, a micro-quadrotor verification swarm, and a UR5e robot-arm assembly platform. These support physical experiments on ground, aerial, manipulation, and multi-robot platforms.</p>
-<p>Embodied collaboration (具身协作) is not a current research direction. It is only a possible later extension.</p>
-
+<main>
+  <div class="wrap">
+    <h1>Research</h1>
+    <p>Autonomous navigation follows the chain “perception — traversability and risk modeling — planning — safe control,” in three research directions and six blocks.</p>
+    <ol class="dirs">
+      <li><span class="num">01</span><div><h3>Off-road navigation</h3><p>Terrain understanding and traversability representation: multi-sensor fusion localization in off-road environments, and traversability mapping that fuses semantics and geometry. Risk decisions and embodied navigation: terrain-risk learning from human demonstration, and safe path planning.</p></div></li>
+      <li><span class="num">02</span><div><h3>Dynamic navigation</h3><p>Dynamic perception and risk prediction (在研). Safe decisions and interactive navigation: safety-critical model predictive control based on extended Euclidean distance, risk-sampling optimization, and velocity-obstacle methods.</p></div></li>
+      <li><span class="num">03</span><div><h3>Multi-robot collaborative navigation</h3><p>Collaborative perception and localization: distributed multi-robot SLAM, and alternating leapfrog collaborative SLAM in degenerate tunnel environments. Collaborative planning and task division: distributed swarm navigation based on smoothed-particle hydrodynamics, and multi-vehicle cooperative task assignment.</p></div></li>
+      <li><span class="num">04</span><div><h3>Embodied operations and applications</h3><p>Robot skill learning and augmentation for assembly tasks, and manipulation-skill learning with Sim2Real transfer in contact-rich scenes, combined with autonomous navigation to form a mobile-manipulation capability.</p></div></li>
+    </ol>
+    <div class="filters"><button type="button" data-filter="all" class="on">All</button>
+      <button type="button" data-filter="offroad">Off-road navigation</button>
+      <button type="button" data-filter="dynamic">Dynamic navigation</button>
+      <button type="button" data-filter="multi">Multi-robot collaborative navigation</button>
+      <button type="button" data-filter="manipulation">Embodied operations and applications</button>
+      <button type="button" data-filter="platform">Platforms</button></div>
+    <div class="grid">
+      <article class="item" data-group="offroad">
+        <img src="../images/lab/nav-offroad.png" alt="Off-road navigation: human demonstration trajectories and a risk-cost map">
+        <div class="body"><h3>Off-road navigation</h3><p class="cap">Human demonstration trajectories and a risk-cost map</p><p class="detail">Terrain understanding and traversability representation: multi-sensor fusion localization in off-road environments, and traversability mapping that fuses semantics and geometry. Risk decisions and embodied navigation: terrain-risk learning from human demonstration, and safe path planning.</p></div>
+      </article>
+      <article class="item" data-group="dynamic">
+        <img src="../images/lab/nav-dynamic.png" alt="Dynamic navigation: a safe obstacle-avoidance experiment among pedestrians">
+        <div class="body"><h3>Dynamic navigation</h3><p class="cap">A safe obstacle-avoidance experiment among pedestrians</p><p class="detail">Dynamic perception and risk prediction (在研). Safe decisions and interactive navigation: safety-critical model predictive control based on extended Euclidean distance, risk-sampling optimization, and velocity-obstacle methods.</p></div>
+      </article>
+      <article class="item" data-group="multi">
+        <img src="../images/lab/nav-multi.png" alt="Multi-robot collaborative navigation: a cooperative navigation experiment in a dynamic environment">
+        <div class="body"><h3>Multi-robot collaborative navigation</h3><p class="cap">A cooperative navigation experiment in a dynamic environment</p><p class="detail">Collaborative perception and localization: distributed multi-robot SLAM, and alternating leapfrog collaborative SLAM in degenerate tunnel environments. Collaborative planning and task division: distributed swarm navigation based on smoothed-particle hydrodynamics, and multi-vehicle cooperative task assignment.</p></div>
+      </article>
+      <article class="item" data-group="manipulation">
+        <img src="../images/lab/manipulation.png" alt="Assembly pre-adjustment: an arm pushes a T-shaped object to a target pose">
+        <div class="body"><h3>Embodied operations and applications</h3><p class="cap">An arm pushes a T-shaped object to a target pose</p><p class="detail">Robot skill learning and augmentation for assembly tasks, and manipulation-skill learning with Sim2Real transfer in contact-rich scenes, combined with autonomous navigation to form a mobile-manipulation capability.</p></div>
+      </article>
+      <article class="item" data-group="platform">
+        <img src="../images/lab/platform-wheeled-1.png" alt="Wheeled mobile robot ×2, AgileX Scout 2.0">
+        <div class="body"><h3>Wheeled mobile robot ×2</h3><p class="cap">Ground platform · AgileX Scout 2.0</p></div>
+      </article>
+      <article class="item" data-group="platform">
+        <img src="../images/lab/platform-quadruped.png" alt="Quadruped robot ×3, Unitree B2">
+        <div class="body"><h3>Quadruped robot ×3</h3><p class="cap">Ground platform · Unitree B2</p></div>
+      </article>
+      <article class="item" data-group="platform">
+        <img src="../images/lab/platform-humanoid.png" alt="Humanoid robot ×3, Unitree G2">
+        <div class="body"><h3>Humanoid robot ×3</h3><p class="cap">Ground platform · Unitree G2</p></div>
+      </article>
+      <article class="item" data-group="platform">
+        <img src="../images/lab/platform-uav.png" alt="Micro-quadrotor swarm ×8">
+        <div class="body"><h3>Micro-quadrotor swarm ×8</h3><p class="cap">Aerial platform</p></div>
+      </article>
+      <article class="item" data-group="platform">
+        <img src="../images/lab/platform-ur5e.png" alt="UR5e robot-arm assembly platform">
+        <div class="body"><h3>UR5e robot-arm assembly platform</h3><p class="cap">Intelligent-manipulation platform</p><p class="detail">A robot-arm experimental platform for peg-in-hole assembly and related tasks, equipped with a UR5e arm and a RealSense D435 camera.</p></div>
+      </article>
+    </div>
+    <p>The laboratory has wheeled mobile robots, quadruped robots, humanoid robots, a micro-quadrotor verification swarm, and a UR5e robot-arm assembly platform. These support physical experiments on ground, aerial, manipulation, and multi-robot platforms.</p>
+    <p>Embodied collaboration (具身协作) is not a current research direction. It is only a possible later extension.</p>
+  </div>
+</main>
+<p class="foot"><span class="wrap">© 2026 AUSIM Lab · Shenzhen University. Unpublished draft. No public deployment.</span></p>
+<script src="../js/nav.js"></script>
 <script>
 document.querySelectorAll(".filters button").forEach(function (btn) {
   btn.addEventListener("click", function () {
@@ -76,14 +108,5 @@ document.querySelectorAll(".filters button").forEach(function (btn) {
   });
 });
 </script>
-
-
-  </main>
-  <aside class="rail">
-    <p>Links</p>
-    <a href="publications.html">Results</a><a href="https://cmce.szu.edu.cn/info/1686/5237.htm">Faculty page</a><a href="mailto:zhangbo@szu.edu.cn">Email</a><a href="https://space.bilibili.com/509380729">Bilibili</a>
-  </aside>
-</div>
-<p class="foot">© 2026 AUSIM Lab · Shenzhen University. Unpublished draft. No public deployment.</p>
 </body>
 </html>
