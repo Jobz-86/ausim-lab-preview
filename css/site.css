@@ -15,7 +15,8 @@ body {
   color: var(--ink);
   font-family: "Noto Serif", "Noto Serif SC", "Songti SC", Georgia, serif;
   font-size: 17px;
-  line-height: 1.7;
+  font-weight: 400;
+  line-height: 1.75;
 }
 img { max-width: 100%; }
 a { color: var(--accent); }
@@ -23,13 +24,17 @@ a { color: var(--accent); }
   background: #6b3a00;
   color: #fff;
   text-align: center;
-  font-size: 0.86rem;
+  font-size: 0.75rem;
   letter-spacing: 0.01em;
-  padding: 0.45rem 1rem;
+  line-height: 1.3;
+  padding: 0.22rem 1rem;
 }
 .wrap {
   width: min(1000px, calc(100% - 40px));
   margin: 0 auto;
+}
+.top .wrap {
+  width: min(1180px, calc(100% - 72px));
 }
 .top {
   position: sticky;
@@ -43,8 +48,8 @@ a { color: var(--accent); }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
-  min-height: 72px;
+  gap: 28px;
+  min-height: 88px;
 }
 .brand {
   display: flex;
@@ -52,8 +57,8 @@ a { color: var(--accent); }
   flex: none;
 }
 .brand img {
-  width: 56px;
-  height: 56px;
+  width: 72px;
+  height: 72px;
   display: block;
 }
 .nav-btn {
@@ -70,19 +75,20 @@ a { color: var(--accent); }
   flex-wrap: wrap;
   align-items: center;
   justify-content: flex-end;
-  gap: 8px 18px;
+  gap: 6px 26px;
 }
 .site-nav a {
   color: var(--ink);
   text-decoration: none;
-  font-size: 0.98rem;
+  font-size: 1rem;
+  font-weight: 500;
 }
 .site-nav a[aria-current="page"],
 .site-nav a:hover { color: var(--accent); }
 .site-nav .lang { color: var(--accent); }
 .motto {
   border-bottom: 1px solid var(--line);
-  padding: 18px 0 16px;
+  padding: 8px 0 7px;
 }
 .motto blockquote {
   margin: 0;
@@ -91,26 +97,133 @@ a { color: var(--accent); }
 .motto p {
   margin: 0;
   font-style: italic;
-  font-size: 1.02rem;
-  line-height: 1.55;
+  font-size: 0.92rem;
+  line-height: 1.45;
 }
 .motto footer {
-  margin: 6px 0 0;
+  margin: 2px 0 0;
   color: var(--muted);
-  font-size: 0.86rem;
+  font-size: 0.8rem;
   font-style: normal;
 }
 .motto footer::before { content: "\2014\00a0"; }
-main { padding: 56px 0 72px; }
+main { padding: 0 0 88px; }
+.showcase {
+  height: 420px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  overflow: hidden;
+  margin-top: 12px;
+  padding: 0 28px;
+}
+.scol {
+  flex: 0 0 188px;
+  width: 188px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(180deg, transparent, #000 7%, #000 93%, transparent);
+}
+.strack { display: flex; flex-direction: column; width: 100%; }
+.sset { display: flex; flex-direction: column; gap: 16px; padding-bottom: 16px; }
+.robot {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--card);
+}
+.robot .shot { position: relative; background: #f3efe9; }
+.robot img, .robot .blank {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+.robot .blank { display: grid; place-items: center; color: var(--muted); }
+.robot .badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  color: #fff;
+  background: var(--accent);
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+.robot .meta {
+  padding: 8px 10px 10px;
+  border-top: 1px solid var(--line);
+}
+.robot h3 { margin: 0; font-size: 0.92rem; font-weight: 600; line-height: 1.25; }
+.robot p { margin: 3px 0 0; color: var(--muted); font-size: 0.75rem; line-height: 1.35; letter-spacing: 0.03em; }
+.scol:hover .strack { animation-play-state: paused; }
+.scol.up .strack { animation: rise 36s linear infinite; }
+.scol.down .strack { animation: fall 44s linear infinite; }
+.scol.s2.up .strack { animation-duration: 48s; }
+.scol.s3.up .strack { animation-duration: 40s; }
+.scol.s2.down .strack { animation-duration: 52s; }
+@keyframes rise { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+@keyframes fall { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+.platform-note {
+  width: min(1000px, calc(100% - 40px));
+  margin: 22px auto 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.intro { padding: 64px 0 8px; }
+.intro .prose { max-width: 44rem; }
+.intro p { font-size: 1.12rem; line-height: 1.9; margin: 0 0 1.4rem; }
+.home-block { padding-top: 84px; }
+.home-block h2 { margin-top: 0; font-size: 1.65rem; font-weight: 600; }
+.event-row { display: flex; gap: 16px; }
+.event-slot {
+  flex: 1;
+  min-height: 176px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  background: transparent;
+}
+.collab {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px 40px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.collab li {
+  max-width: 220px;
+  min-height: 64px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.collab .slot {
+  width: 120px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+  min-height: 64px;
+}
 h1 {
   margin: 0 0 18px;
   font-weight: 600;
-  font-size: 2.15rem;
+  font-size: 2.05rem;
   line-height: 1.25;
   letter-spacing: -0.01em;
 }
 h2 {
-  margin: 48px 0 16px;
+  margin: 40px 0 16px;
   font-weight: 600;
   font-size: 1.45rem;
   line-height: 1.3;
@@ -172,7 +285,9 @@ h3 { margin: 0 0 6px; font-weight: 600; font-size: 1.08rem; line-height: 1.35; }
   display: block;
   color: inherit;
   text-decoration: none;
-  padding: 18px 0;
+  padding: 16px 0 18px;
+  border: 0;
+  background: transparent;
   border-top: 1px solid var(--line);
 }
 .news a.item:last-child { border-bottom: 1px solid var(--line); }
@@ -298,7 +413,14 @@ figcaption { color: var(--muted); font-size: 0.86rem; margin-top: 6px; }
   font-size: 0.86rem;
   padding: 22px 0 32px;
 }
+@media (prefers-reduced-motion: reduce) {
+  .strack, .scol.up .strack, .scol.down .strack { animation: none; }
+}
 @media (max-width: 860px) {
+  .showcase { height: 320px; gap: 12px; }
+  .scol { flex-basis: 132px; width: 132px; }
+  .event-row { flex-wrap: wrap; }
+  .event-slot { flex-basis: calc(50% - 8px); min-height: 120px; }
   .tiles, .people { grid-template-columns: 1fr 1fr; }
   .partners { grid-template-columns: 1fr 1fr; }
   .pi, .grid { grid-template-columns: 1fr; }
